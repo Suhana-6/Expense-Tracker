@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker - Expense Comparison</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .comparison-section {
+            margin: 20px 0;
+        }
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        .comparison-table th, .comparison-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        .comparison-table th {
+            background-color: #f2f2f2;
+        }
+        .total-row {
+            font-weight: bold;
+            background-color: #e9e9e9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>💰 Expense Comparison</h1>
+            <p>Compare expenses year and month wise by category</p>
+            <div class="header-buttons">
+                <button id="addExpenseBtn" class="btn btn-primary">Add New Expense</button>
+                <button id="backToDashboard" class="btn btn-secondary">Back to Dashboard</button>
+                <button id="logoutBtn" class="btn btn-secondary">Logout</button>
+            </div>
+        </div>
+
+        <!-- Year Comparison -->
+        <div class="comparison-section">
+            <h2>Year-wise Comparison</h2>
+            <div class="select-container">
+                <select id="year1" class="filter-select">
+                    <option value="">Select Year</option>
+                </select>
+                <select id="year2" class="filter-select">
+                    <option value="">Select Year</option>
+                </select>
+                <button id="compareYears" class="btn btn-primary">Compare</button>
+            </div>
+            <table class="comparison-table" id="yearComparisonTable">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th id="yearHeader1">Year 1</th>
+                        <th id="yearHeader2">Year 2</th>
+                        <th>Extra Cost</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Data will be populated here -->
+                </tbody>
+            </table>
+            <p><strong>Total Extra Expense (Year): ₹<span id="totalYearExtra">0.00</span></strong></p>
+        </div>
+
+        <!-- Month Comparison -->
+        <div class="comparison-section">
+            <h2>Month-wise Comparison</h2>
+            <div class="select-container">
+                <select id="month1" class="filter-select">
+                    <option value="">Select Month</option>
+                </select>
+                <select id="month2" class="filter-select">
+                    <option value="">Select Month</option>
+                </select>
+                <button id="compareMonths" class="btn btn-primary">Compare</button>
+            </div>
+            <table class="comparison-table" id="monthComparisonTable">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th id="monthHeader1">Month 1</th>
+                        <th id="monthHeader2">Month 2</th>
+                        <th>Extra Cost</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Data will be populated here -->
+                </tbody>
+            </table>
+            <p><strong>Total Extra Expense (Month): ₹<span id="totalMonthExtra">0.00</span></strong></p>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

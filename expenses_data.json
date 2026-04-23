@@ -1,0 +1,214 @@
+{
+  "users": {
+    "user_1776004593582": {
+      "id": "user_1776004593582",
+      "username": "demo",
+      "password": "demo123",
+      "email": "demo@example.com",
+      "createdAt": "2026-04-12T14:36:33.582Z"
+    },
+    "user_1776005026715": {
+      "id": "user_1776005026715",
+      "username": "suha",
+      "password": "abc123",
+      "email": "suhanamansoor2007@gmail.com",
+      "createdAt": "2026-04-12T14:43:46.715Z"
+    },
+    "user_test_1776005824207": {
+      "id": "user_test_1776005824207",
+      "username": "testuser_1776005824207",
+      "password": "pass123",
+      "email": "test@example.com"
+    },
+    "user_test_dup_1776005824217": {
+      "id": "user_test_dup_1776005824217",
+      "username": "demo",
+      "password": "x",
+      "email": "dup@example.com"
+    },
+    "user_test_dup": {
+      "id": "user_test_dup",
+      "username": "demo",
+      "password": "x",
+      "email": "dup@example.com"
+    },
+    "user_missing": {
+      "id": "user_missing",
+      "username": "",
+      "password": "pass",
+      "email": ""
+    },
+    "user_1776014702313": {
+      "id": "user_1776014702313",
+      "username": "anas",
+      "password": "abc123",
+      "email": "suhanamansoor2007@gmail.com",
+      "createdAt": "2026-04-12T17:25:02.313Z"
+    },
+    "user_1776014859098": {
+      "id": "user_1776014859098",
+      "username": "ashlin",
+      "password": "aaa123",
+      "email": "suhanamansoor2007@gmail.com",
+      "createdAt": "2026-04-12T17:27:39.098Z"
+    }
+  },
+  "expenses": {
+    "user_1776004593582": [
+      {
+        "id": 9999,
+        "description": "test-expense",
+        "amount": 12.34,
+        "category": "Food",
+        "date": "2026-04-12",
+        "paymentMethod": "Cash"
+      }
+    ],
+    "user_1776002452056": [
+      {
+        "id": 1776002680825,
+        "description": "fff",
+        "amount": 100,
+        "category": "Health",
+        "date": "2026-04-12",
+        "paymentMethod": "Online"
+      }
+    ],
+    "user_1776002720329": [
+      {
+        "id": 1776002745575,
+        "description": "coffee",
+        "amount": 0.01,
+        "category": "Education",
+        "date": "2026-04-12",
+        "paymentMethod": "Online"
+      }
+    ],
+    "user_1776003032785": [
+      {
+        "id": 1776003280674,
+        "description": "coffee",
+        "amount": 100,
+        "category": "Utilities",
+        "date": "2026-04-12",
+        "paymentMethod": "Online"
+      }
+    ],
+    "user_1776003591960": [
+      {
+        "id": 1776003615824,
+        "description": "coffee",
+        "amount": 100,
+        "category": "Other",
+        "date": "2026-04-12",
+        "paymentMethod": "Online"
+      },
+      {
+        "id": 1776004098607,
+        "description": "tea",
+        "amount": 10,
+        "category": "Food",
+        "date": "2026-04-12",
+        "paymentMethod": "Cash"
+      }
+    ],
+    "user_1776005026715": [
+      {
+        "id": 1776925127166,
+        "description": "coffee",
+        "amount": 20,
+        "category": "Food",
+        "date": "2026-04-23",
+        "paymentMethod": "Online"
+      },
+      {
+        "id": 1776661786444,
+        "description": "dress",
+        "amount": 5000,
+        "category": "Shopping",
+        "date": "2026-04-20",
+        "paymentMethod": "Cash"
+      },
+      {
+        "id": 1776443075034,
+        "description": "petrol",
+        "amount": 1000,
+        "category": "Utilities",
+        "date": "2026-04-17",
+        "paymentMethod": "Cash"
+      },
+      {
+        "id": 1776662127304,
+        "description": "dress",
+        "amount": 40000,
+        "category": "Shopping",
+        "date": "2026-03-10",
+        "paymentMethod": "Cash"
+      },
+      {
+        "id": 1776939970302,
+        "description": "tea",
+        "amount": 11,
+        "category": "Food",
+        "date": "2025-06-23",
+        "paymentMethod": "Cash"
+      },
+      {
+        "id": 1776941759170,
+        "description": "shoe",
+        "amount": 500,
+        "category": "Shopping",
+        "date": "2026-04-23",
+        "paymentMethod": "Cash"
+      },
+      {
+        "id": 1776941811157,
+        "description": "laptop",
+        "amount": 50000,
+        "category": "Entertainment",
+        "date": "2026-04-01",
+        "paymentMethod": "Cash"
+      },
+      {
+        "id": 1776941842720,
+        "description": "chimney",
+        "amount": 15500,
+        "category": "Utilities",
+        "date": "2026-02-11",
+        "paymentMethod": "Online"
+      },
+      {
+        "id": 1776941892412,
+        "description": "phone",
+        "amount": 97000,
+        "category": "Entertainment",
+        "date": "2026-06-13",
+        "paymentMethod": "Cash"
+      },
+      {
+        "id": 1776941930463,
+        "description": "chain",
+        "amount": 10000,
+        "category": "Shopping",
+        "date": "2026-09-16",
+        "paymentMethod": "Cash"
+      },
+      {
+        "id": 1776941961041,
+        "description": "books",
+        "amount": 1500,
+        "category": "Education",
+        "date": "2026-04-25",
+        "paymentMethod": "Online"
+      },
+      {
+        "id": 1776942022100,
+        "description": "towel",
+        "amount": 200,
+        "category": "Shopping",
+        "date": "2026-04-18",
+        "paymentMethod": "Cash"
+      }
+    ]
+  }
+}

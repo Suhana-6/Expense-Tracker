@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>💰 Expense Tracker</h1>
+            <p>Track and manage your daily expenses</p>
+            <div class="header-buttons">
+                <button id="addExpenseBtn" class="btn btn-primary">Add New Expense</button>
+                <button id="viewExpensesBtn" class="btn btn-secondary">View Expenses</button>
+                <button id="compareExpensesBtn" class="btn btn-secondary">Compare Expenses</button>
+                <button id="logoutBtn" class="btn btn-secondary">Logout</button>
+            </div>
+        </div>
+
+        <!-- Summary Section -->
+        <div class="summary-section">
+            <div class="summary-card total">
+                <h3>Total Expenses</h3>
+                <p class="amount" id="totalAmount">₹0.00</p>
+            </div>
+            <div class="summary-card">
+                <h3>This Month</h3>
+                <p class="amount" id="monthAmount">₹0.00</p>
+            </div>
+        </div>
+
+        <!-- Statistics Section -->
+        <div class="statistics-section">
+            <h2>Category Breakdown</h2>
+            <div class="chart-container">
+                <canvas id="categoryPieChart"></canvas>
+            </div>
+            <div id="categoryStats" class="category-stats">
+                <p class="empty-message">No data to display</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Load Chart.js
+        (function() {
+            var script = document.createElement('script');
+            script.src = 'https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js';
+            script.onload = function() {
+                console.log('Chart.js loaded successfully');
+            };
+            script.onerror = function() {
+                console.warn('Failed to load Chart.js from CDN, trying fallback');
+                var fallback = document.createElement('script');
+                fallback.src = 'https://unpkg.com/chart.js@4.4.0/dist/chart.umd.min.js';
+                fallback.onload = function() {
+                    console.log('Chart.js fallback loaded');
+                };
+                fallback.onerror = function() {
+                    console.error('Failed to load Chart.js');
+                };
+                document.head.appendChild(fallback);
+            };
+            document.head.appendChild(script);
+        })();
+    </script>
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
