@@ -124,7 +124,7 @@ app.post('/api/users', (req, res) => {
 });
 
 // Start server
-app.listen(PORT, () => {
-    console.log(`Expense Tracker server running at http://localhost:${PORT}`);
+app.listen(PORT, '0.0.0.0', () => {
+    console.log(`Expense Tracker server running at http://0.0.0.0:${PORT}`);
     console.log('Data is automatically saved to expenses_data.json');
 });
